@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log
+dist/
+build/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
